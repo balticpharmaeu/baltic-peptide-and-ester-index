@@ -43,3 +43,8 @@ The companion Jupyter notebook reads the local CSV and displays the reference ta
 - [Latviešu](https://balticpharma.eu/lv/)
 - [Eesti](https://balticpharma.eu/et/)
 - [Русский](https://balticpharma.eu/ru/)
+
+
+## Published dataset
+
+[View the Baltic Peptide and Ester Index on Hugging Face](https://huggingface.co/datasets/balticpharmaeu/baltic-peptide-and-ester-index)
